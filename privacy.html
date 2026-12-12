@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YTM Refresh privacy policy</title>
+<meta name="description" content="Privacy policy of the YTM Refresh browser extension for YouTube Music, in English and Ukrainian.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121214);--ink:light-dark(#17171a,#ececf0);--mute:light-dark(#5c5c66,#a4a4ae);--line:light-dark(#e6e6ea,#2b2b31);--red:#e5173f;--band:light-dark(#fff1f3,#2a1218)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+header{background:var(--red);color:#fff}
+header div,main{max-width:860px;margin:0 auto;padding:0 20px}
+header div{padding-block:40px 32px}
+.logo{display:flex;align-items:center;gap:14px;font-weight:700;font-size:20px}
+.logo svg{flex:none}
+h1{font-size:clamp(32px,6vw,46px);line-height:1.05;margin:22px 0 10px}
+header p{margin:0;opacity:.92;max-width:60ch}
+nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+nav a{color:#fff;border:1.5px solid rgba(255,255,255,.7);border-radius:999px;padding:8px 18px;text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover,nav a:focus-visible{background:#fff;color:var(--red);outline:none}
+section{padding:36px 0 12px;border-bottom:1px solid var(--line)}
+section:last-of-type{border:0}
+h2{font-size:30px;line-height:1.1;margin:0 0 6px}
+h3{font-size:19px;margin:30px 0 8px}
+.upd{color:var(--mute);font-size:14px;margin:0 0 18px}
+.key{background:var(--band);border-left:4px solid var(--red);padding:14px 18px;border-radius:0 10px 10px 0;margin:16px 0}
+.key strong{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--mute);font-weight:600}
+code{font-size:.92em;background:var(--band);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+ul{padding-left:20px}li{margin:4px 0}
+a{color:var(--red)}
+footer{max-width:860px;margin:0 auto;padding:28px 20px 48px;color:var(--mute);font-size:14px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);font-size:13px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header><div>
+  <div class="logo"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><rect x="9" y="12" width="16" height="4" rx="2" fill="#e5173f"/><rect x="9" y="18" width="22" height="4" rx="2" fill="#e5173f"/><rect x="9" y="24" width="13" height="4" rx="2" fill="#e5173f"/></svg>YTM Refresh</div>
+  <h1>Privacy policy</h1>
+  <p>No servers of our own, no accounts, no analytics, no ads. Your data stays in your browser; only what a feature needs is sent to the service that provides it.</p>
+  <nav><a href="#en">English</a><a href="#uk">Українська</a></nav>
+</div></header>
+<main>
+<section id="en" lang="en">
+  <h2>English</h2>
+  <p class="upd">Last updated: 11 December 2026 · applies to YTM Refresh 2.1.0 and later</p>
+  <p>YTM Refresh is a browser extension that changes how YouTube Music (<code>music.youtube.com</code>) looks and adds synced lyrics, translation and a focus mode. It works only on YouTube Music pages.</p>
+  <div class="key"><strong>In short:</strong> the developer collects nothing. The extension has no server, does not identify you, does not track your browsing and does not sell or share data. Requests to third-party services are made without your cookies.</div>
+
+  <h3>What leaves your browser, and when</h3>
+  <table class="stack"><thead><tr><th>When</th><th>Sent to</th><th>What is sent</th></tr></thead><tbody>
+  <tr><td>Lyrics are on and the current or next queued song is looked up</td><td><code>lrclib.net</code> (LRCLIB)</td><td>song title, artist, album, length</td></tr>
+  <tr><td>Same</td><td><code>music.163.com</code> (NetEase Cloud Music)</td><td>song title, artist</td></tr>
+  <tr><td>Same</td><td><code>lyrics.kugou.com</code> (KuGou)</td><td>song title, artist, length</td></tr>
+  <tr><td>Same</td><td><code>music.youtube.com</code> (YouTube Music itself)</td><td>the id of the playing video, without your cookies</td></tr>
+  <tr><td>You search for lyrics manually</td><td>the enabled sources above</td><td>the title and artist you typed; KuGou also gets the song length</td></tr>
+  <tr><td>Translation is on</td><td><code>translate.googleapis.com</code> (Google Translate)</td><td>the lyric lines of the current song and the target language</td></tr>
+  <tr><td>A cover is shown, preloaded or used for the accent colour</td><td><code>*.googleusercontent.com</code>, <code>*.ggpht.com</code>, <code>i.ytimg.com</code></td><td>a request for the cover image</td></tr>
+  </tbody></table>
+  <p>Each lyrics source can be switched off in the extension popup (Lyrics → Lyrics sources); a switched-off source receives nothing. Lyrics, translation, or the whole extension can be switched off too. These services handle requests under their own privacy policies.</p>
+
+  <h3>What is stored, and where</h3>
+  <ul>
+    <li><strong>Settings</strong> in Chrome sync storage. If you use Chrome Sync, Chrome copies them between your own devices.</li>
+    <li><strong>Lyrics cache</strong> in local storage: found lyrics, the source you chose and the timing offset per song, up to 400 songs.</li>
+    <li><strong>Temporary cache</strong> in session storage: cover colours and translations, cleared when the browser closes.</li>
+    <li><strong>Small interface data</strong>: how many times the keyboard hint was shown (extension storage) and the size of the floating lyrics window (YouTube Music site storage).</li>
+  </ul>
+  <p>None of this is sent to the developer. Uninstalling the extension deletes its storage; the floating window size can be removed by clearing site data for <code>music.youtube.com</code>.</p>
+
+  <h3>What the extension does not do</h3>
+  <ul>
+    <li>It does not read or send your YouTube account details, history, playlists, messages or cookies.</li>
+    <li>It does not collect personally identifiable information, location, health, financial or authentication data.</li>
+    <li>It does not use data for advertising, credit checks or any purpose unrelated to its features, and does not sell or transfer data to third parties except as described above to provide those features.</li>
+  </ul>
+  <p>The use of information follows the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy</a>, including its Limited Use requirements.</p>
+
+  <h3>Children</h3>
+  <p>The extension is not directed at children and collects no data from anyone.</p>
+
+  <h3>Changes</h3>
+  <p>If the extension starts sending data anywhere new, this page will be updated before that version is released, and the date above will change.</p>
+
+  <h3>Contact</h3>
+  <p>Questions about privacy: email <a href="mailto:ytmrefresh@gmail.com">ytmrefresh@gmail.com</a> or use the Support tab of the YTM Refresh page in the Chrome Web Store.</p>
+</section>
+
+<section id="uk" lang="uk">
+  <h2>Українська</h2>
+  <p class="upd">Оновлено: 11 грудня 2026 · стосується YTM Refresh 2.1.0 і новіших версій</p>
+  <p>YTM Refresh — розширення браузера, яке змінює вигляд YouTube Music (<code>music.youtube.com</code>) і додає синхронізований текст пісень, переклад і режим фокусу. Воно працює лише на сторінках YouTube Music.</p>
+  <div class="key"><strong>Коротко:</strong> розробник нічого не збирає. У розширення немає сервера, воно не встановлює вашу особу, не відстежує, які сайти ви відвідуєте, і не продає й не передає дані. Запити до сторонніх сервісів надсилаються без ваших cookies.</div>
+
+  <h3>Що й коли залишає браузер</h3>
+  <table class="stack"><thead><tr><th>Коли</th><th>Куди</th><th>Що надсилається</th></tr></thead><tbody>
+  <tr><td>Текст увімкнено, і розширення шукає поточну або наступну пісню в черзі</td><td><code>lrclib.net</code> (LRCLIB)</td><td>назва, виконавець, альбом, тривалість</td></tr>
+  <tr><td>Так само</td><td><code>music.163.com</code> (NetEase Cloud Music)</td><td>назва, виконавець</td></tr>
+  <tr><td>Так само</td><td><code>lyrics.kugou.com</code> (KuGou)</td><td>назва, виконавець, тривалість</td></tr>
+  <tr><td>Так само</td><td><code>music.youtube.com</code> (сам YouTube Music)</td><td>id відео, що грає, без ваших cookies</td></tr>
+  <tr><td>Ви шукаєте текст вручну</td><td>увімкнені джерела вище</td><td>назва й виконавець, які ви ввели; KuGou також отримує тривалість</td></tr>
+  <tr><td>Переклад увімкнено</td><td><code>translate.googleapis.com</code> (Google Перекладач)</td><td>рядки тексту поточної пісні й мова перекладу</td></tr>
+  <tr><td>Обкладинку показано, завантажено наперед або взято для кольору</td><td><code>*.googleusercontent.com</code>, <code>*.ggpht.com</code>, <code>i.ytimg.com</code></td><td>запит на зображення обкладинки</td></tr>
+  </tbody></table>
+  <p>Кожне джерело тексту можна вимкнути в панелі розширення (Текст → Джерела тексту); вимкнене джерело не отримує нічого. Так само можна вимкнути текст, переклад або все розширення. Ці сервіси обробляють запити за власними політиками конфіденційності.</p>
+
+  <h3>Що зберігається і де</h3>
+  <ul>
+    <li><strong>Налаштування</strong> — у сховищі синхронізації Chrome. Якщо увімкнено синхронізацію Chrome, вона переносить їх між вашими пристроями.</li>
+    <li><strong>Кеш текстів</strong> — у локальному сховищі: знайдені тексти, вибране джерело й затримка для кожної пісні, до 400 пісень.</li>
+    <li><strong>Тимчасовий кеш</strong> — у сховищі сесії: кольори обкладинок і переклади; очищається, коли закриваєте браузер.</li>
+    <li><strong>Дрібні дані інтерфейсу</strong>: скільки разів показано підказку з клавішами (сховище розширення) і розмір плаваючого вікна з текстом (дані сайту YouTube Music).</li>
+  </ul>
+  <p>Нічого з цього не надсилається розробнику. Видалення розширення стирає його сховище; розмір плаваючого вікна зникне, якщо очистити дані сайту <code>music.youtube.com</code>.</p>
+
+  <h3>Чого розширення не робить</h3>
+  <ul>
+    <li>Не читає й не надсилає дані вашого акаунта YouTube, історію, плейлисти, повідомлення чи cookies.</li>
+    <li>Не збирає особисті дані, місцеперебування, медичні, фінансові дані чи дані для входу.</li>
+    <li>Не використовує дані для реклами, перевірки кредитоспроможності чи будь-якої мети, не пов'язаної з його функціями, і не продає й не передає дані третім особам, крім описаного вище для роботи функцій.</li>
+  </ul>
+  <p>Дані використовуються згідно з <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Політикою щодо даних користувачів Chrome Web Store</a>, зокрема її вимогами обмеженого використання (Limited Use).</p>
+
+  <h3>Діти</h3>
+  <p>Розширення не призначене спеціально для дітей і ні від кого не збирає даних.</p>
+
+  <h3>Зміни</h3>
+  <p>Якщо розширення почне надсилати дані кудись іще, цю сторінку буде оновлено до виходу такої версії, і дата вгорі зміниться.</p>
+
+  <h3>Контакти</h3>
+  <p>Питання щодо конфіденційності: пишіть на <a href="mailto:ytmrefresh@gmail.com">ytmrefresh@gmail.com</a> або у вкладку «Підтримка» на сторінці YTM Refresh у Chrome Web Store.</p>
+</section>
+</main>
+<footer>YTM Refresh is an independent extension and is not affiliated with YouTube or Google. · YTM Refresh — незалежне розширення, не пов'язане з YouTube чи Google.</footer>
+</body>
+</html>
